@@ -1,6 +1,6 @@
 Hasnain Abbas | Portfolio
 
-Personal portfolio website of Hasnain Abbas, Software Engineering Intern and Computer Science graduate (Riphah International University, Islamabad, Campus Lahore).
+Personal portfolio website of Hasnain Abbas, Android and Mobile App Developer Intern and Computer Science graduate (Riphah International University, Islamabad, Campus Lahore).
 
 Live site: https://hasnainabbas-42917.github.io/hasnain-portfolio/
 
@@ -10,9 +10,9 @@ I build reliable backends, mobile apps and intelligent software.
 
 My work covers:
 
-Backend: Python, FastAPI, Flask, REST APIs
+Mobile: React Native, TypeScript, Android
 
-Mobile: Flutter and Dart
+Backend: Node.js, Express.js, Python, FastAPI, Flask, REST APIs
 
 AI/ML: TensorFlow, CNN based models
 

@@ -272,3 +272,8 @@ form .btn{align-self:center}
   }
   .nl::after{display:none}
 }
+
+/* Longer role title under the name: keep the navbar on one line */
+@media(max-width:1100px){
+  .brand-text small{font-size:.66rem;letter-spacing:.6px}
+}
